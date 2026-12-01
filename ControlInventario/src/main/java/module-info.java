@@ -1,9 +1,9 @@
-module cl.duoc.controlinventario {
+module cl.inventario.controlinventario {
     requires javafx.controls;
     requires javafx.fxml;
-    requires java.desktop;
 
+    requires org.kordamp.bootstrapfx.core;
 
-    opens cl.duoc.controlinventario to javafx.fxml;
-    exports cl.duoc.controlinventario;
+    opens cl.inventario.controlinventario to javafx.fxml;
+    exports cl.inventario.controlinventario;
 }

@@ -40,7 +40,7 @@ public class HelloController {
     private ObservableList<Producto> listaProductos = FXCollections.observableArrayList();
 
     @FXML
-    public void initialize(){
+    public void initialize() {
         colCodigo.setCellValueFactory(new PropertyValueFactory<>("codigo"));
         colNombre.setCellValueFactory(new PropertyValueFactory<>("nombre"));
         colStock.setCellValueFactory(new PropertyValueFactory<>("stock"));
@@ -50,7 +50,7 @@ public class HelloController {
     }
 
     @FXML
-    protected void onGuardarClick(){
+    protected void onGuardarClick() {
         String codigo = txtCodigo.getText();
         String nombre = txtNombre.getText();
         int stock = Integer.parseInt(txtStock.getText());
